@@ -1,0 +1,392 @@
+/* ===== RESET ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== VARIABLES ===== */
+
+:root {
+    --azul-principal: #0d47a1;
+    --azul-secundario: #1565c0;
+    --gris-claro: #f4f6f9;
+    --gris-medio: #d6dce5;
+    --gris-texto: #4a4a4a;
+    --blanco: #ffffff;
+    --sombra: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ===== BODY ===== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--gris-claro);
+    color: var(--gris-texto);
+    line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+
+header {
+    background: linear-gradient(
+        135deg,
+        var(--azul-principal),
+        var(--azul-secundario)
+    );
+
+    color: white;
+    padding: 20px 0;
+    box-shadow: var(--sombra);
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    background-color: rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 10px 20px;
+    margin-top: 15px;
+}
+
+/* ===== LOGO ===== */
+
+.logo {
+    height: 90px;
+    object-fit: contain;
+}
+
+/* ===== LINKS NAV ===== */
+
+.navbar-nav .nav-link {
+    color: white !important;
+    font-weight: 600;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #bbdefb !important;
+}
+
+/* ===== HERO ===== */
+
+.hero {
+    background: linear-gradient(
+        rgba(13,71,161,0.75),
+        rgba(13,71,161,0.75)
+    ),
+    url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1400');
+
+    background-size: cover;
+    background-position: center;
+
+    color: white;
+    text-align: center;
+
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 1.2rem;
+}
+
+/* ===== SECCIONES ===== */
+
+.section {
+    padding: 70px 0;
+}
+
+/* ===== TITULOS ===== */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    color: var(--azul-principal);
+    font-weight: bold;
+    font-size: 2rem;
+}
+
+/* ===== CARDS ===== */
+
+.service-card {
+    background-color: white;
+    border-radius: 18px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: var(--sombra);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+/* ===== ICONOS ===== */
+
+.service-card i {
+    font-size: 3rem;
+    color: var(--azul-principal);
+    margin-bottom: 20px;
+}
+
+/* ===== TITULOS CARDS ===== */
+
+.service-card h4 {
+    margin-bottom: 15px;
+    color: var(--azul-principal);
+    font-weight: bold;
+}
+
+/* ===== TEXTO ===== */
+
+.service-card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+/* ===== BOTONES ===== */
+
+.btn-custom {
+    background-color: var(--azul-principal);
+    color: white;
+    border-radius: 10px;
+    padding: 10px 25px;
+    font-weight: bold;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-custom:hover {
+    background-color: var(--azul-secundario);
+    transform: scale(1.05);
+}
+
+/* ===== NOTICIAS ===== */
+
+.news-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-5px);
+}
+
+.news-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.news-content {
+    padding: 20px;
+}
+
+/* ===== FOOTER ===== */
+
+footer {
+    background-color: #0b2d63;
+    color: white;
+    padding: 50px 0 20px;
+}
+
+footer h5 {
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+}
+
+footer ul li {
+    margin-bottom: 10px;
+}
+
+footer a {
+    color: #d6e4ff;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* ===== COPYRIGHT ===== */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin-top: 30px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media (max-width: 768px) {
+
+    .hero h1 {
+        font-size: 2rem;
+    }
+
+    .navbar {
+        text-align: center;
+    }
+
+    .navbar-nav .nav-link {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}
+
+.navbar-scrolled{
+    background-color:#0b2d63 !important;
+    transition:0.3s;
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* ===== CARRUSEL ===== */
+
+.carrusel-section {
+    background-color: var(--gris-claro);
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0,0,0,0.45);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.carousel-caption h3 {
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    margin-bottom: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px){
+
+    .carousel-item img {
+        height: 280px;
+    }
+
+    .carousel-caption {
+        padding: 10px;
+    }
+
+    .carousel-caption h3 {
+        font-size: 1.2rem;
+    }
+
+    .carousel-caption p {
+        font-size: 0.9rem;
+    }
+
+}
+
+/* ===== ACCESOS RAPIDOS ===== */
+
+.card-acceso{
+
+    background-color: white;
+    border-radius: 18px;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    box-shadow: var(--sombra);
+
+    transition: 0.3s;
+
+    height: 100%;
+
+    display: block;
+
+    text-decoration: none;
+
+    color: var(--gris-texto);
+}
+
+.card-acceso:hover{
+
+    transform: translateY(-8px);
+
+    background-color: #eef4ff;
+}
+
+.card-acceso i{
+
+    font-size: 3rem;
+
+    color: var(--azul-principal);
+
+    margin-bottom: 20px;
+
+    display: block;
+}
+
+.card-acceso h4{
+
+    color: var(--azul-principal);
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+/* =========================
+   FORMULARIO CONTACTO
+========================= */
+
+.formulario-box{
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: var(--sombra);
+}
+
+.form-control{
+    border-radius: 12px;
+    padding: 12px;
+    border: 1px solid #ced4da;
+}
+
+.form-control:focus{
+    box-shadow: none;
+    border-color: var(--azul-principal);
+}
+
+.error-text{
+    color: red;
+    font-size: 0.9rem;
+}
+
+.alert{
+    border-radius: 12px;
+}
